@@ -43,7 +43,7 @@ BMI = (weight * 703) / (height * height)
 print(BMI)
 ```
 
-Example run:
+### Example run:
 
 ```
 Enter your weight in pounds: 100  
@@ -84,7 +84,7 @@ else:
     print("Enter valid input")
 ```
 
-Example run:
+### Example run:
 
 ```
 Enter your weight in pounds: 100  
@@ -122,7 +122,7 @@ else:
     print("Enter valid input")
 ```
 
-Example run:
+### Example run:
 
 ```
 Enter your name: Kayla  
